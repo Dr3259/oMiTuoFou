@@ -31,7 +31,7 @@ export default function Home() {
       <Card className="w-full max-w-2xl text-center shadow-lg bg-card/80 backdrop-blur-sm">
         <CardHeader>
           <CardTitle className="font-headline text-3xl text-primary">
-            Daily Wisdom
+            每日智慧
           </CardTitle>
         </CardHeader>
         <CardContent>
@@ -46,7 +46,7 @@ export default function Home() {
             size="icon"
             onClick={getRandomQuote}
             className="mt-8 text-muted-foreground hover:text-primary"
-            aria-label="Get a new quote"
+            aria-label="获取新名言"
           >
             <RefreshCw className="h-5 w-5" />
           </Button>

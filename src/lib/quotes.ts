@@ -1,54 +1,54 @@
 export const buddhistQuotes = [
   {
-    text: 'The mind is everything. What you think you become.',
-    author: 'Buddha',
+    text: '心是一切。你想什么，就成为什么。',
+    author: '佛陀',
   },
   {
-    text: 'Do not dwell in the past, do not dream of the future, concentrate the mind on the present moment.',
-    author: 'Buddha',
+    text: '不住过去，不梦未来，专注于当下。',
+    author: '佛陀',
   },
   {
-    text: 'Three things cannot be long hidden: the sun, the moon, and the truth.',
-    author: 'Buddha',
+    text: '三样东西不会长久隐藏：太阳、月亮和真相。',
+    author: '佛陀',
   },
   {
-    text: 'Peace comes from within. Do not seek it without.',
-    author: 'Buddha',
+    text: '平静发自内心。莫向外求。',
+    author: '佛陀',
   },
   {
-    text: 'However many holy words you read, however many you speak, what good will they do you if you do not act on upon them?',
-    author: 'Buddha',
+    text: '无论你读了多少圣言，说了多少，如果你不付诸行动，它们对你有什么好处？',
+    author: '佛陀',
   },
   {
-    text: 'The root of suffering is attachment.',
-    author: 'Buddha',
+    text: '痛苦的根源是执着。',
+    author: '佛陀',
   },
   {
-    text: 'There is no path to happiness: happiness is the path.',
-    author: 'Buddha',
+    text: '没有通往幸福的道路：幸福本身就是道路。',
+    author: '佛陀',
   },
   {
-    text: 'You will not be punished for your anger, you will be punished by your anger.',
-    author: 'Buddha',
+    text: '你不会因为你的愤怒而受到惩罚，你会被你的愤怒所惩罚。',
+    author: '佛陀',
   },
   {
-    text: 'Holding on to anger is like grasping a hot coal with the intent of throwing it at someone else; you are the one who gets burned.',
-    author: 'Buddha',
+    text: '执着于愤怒就像抓着一块热炭，意图扔向别人；最终是你自己被烫伤。',
+    author: '佛陀',
   },
   {
-    text: 'Even as a solid rock is unshaken by the wind, so are the wise unshaken by praise or blame.',
-    author: 'Buddha',
+    text: '智者不为毁誉所动，如如不动。',
+    author: '佛陀',
   },
   {
-    text: 'To understand everything is to forgive everything.',
-    author: 'Buddha'
+    text: '了解一切就是宽恕一切。',
+    author: '佛陀'
   },
   {
-    text: 'Wear your ego like a loose-fitting garment.',
-    author: 'Buddha'
+    text: '把你的自我像一件宽松的衣服一样穿着。',
+    author: '佛陀'
   },
   {
-    text: 'The only real failure in life is not to be true to the best one knows.',
-    author: 'Buddha'
+    text: '生命中唯一的真正失败是不忠于自己所知的最好。',
+    author: '佛陀'
   }
 ];

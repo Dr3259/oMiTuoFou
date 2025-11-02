@@ -31,11 +31,11 @@ export function DictionaryClient({ dictionary }: DictionaryClientProps) {
         <Search className="absolute left-3 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
         <Input
           type="search"
-          placeholder="Search for a term..."
+          placeholder="搜索术语..."
           className="pl-10"
           value={searchTerm}
           onChange={(e) => setSearchTerm(e.target.value)}
-          aria-label="Search dictionary"
+          aria-label="搜索词典"
         />
       </div>
 
@@ -54,7 +54,7 @@ export function DictionaryClient({ dictionary }: DictionaryClientProps) {
 
       {filteredDictionary.length === 0 && (
         <p className="text-center text-muted-foreground">
-          No terms found for "{searchTerm}".
+          未找到术语 "{searchTerm}"。
         </p>
       )}
     </div>

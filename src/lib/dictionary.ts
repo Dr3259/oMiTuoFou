@@ -1,47 +1,47 @@
 export const buddhistDictionary = [
   {
-    term: 'Dharma',
+    term: '法 (Dharma)',
     definition:
-      'The teachings of the Buddha; the cosmic law and order that governs the universe.',
+      '佛陀的教义；支配宇宙的宇宙法则和秩序。',
   },
   {
-    term: 'Karma',
+    term: '业 (Karma)',
     definition:
-      'The law of cause and effect, where wholesome and unwholesome actions in this life influence one\'s future experiences and rebirths.',
+      '因果法则，即今生的善恶行为会影响未来的经历和转世。',
   },
   {
-    term: 'Nirvana',
+    term: '涅槃 (Nirvana)',
     definition:
-      'The ultimate goal of Buddhism, a transcendent state of liberation from suffering, desire, and the cycle of rebirth (samsara).',
+      '佛教的最终目标，一种从痛苦、欲望和轮回（samsara）中解脱出来的超然状态。',
   },
   {
-    term: 'Samsara',
+    term: '轮回 (Samsara)',
     definition:
-      'The endless cycle of birth, death, and rebirth, characterized by suffering and dissatisfaction (dukkha).',
+      '生、死、再生的无尽循环，以痛苦和不满足（dukkha）为特征。',
   },
   {
-    term: 'Bodhisattva',
+    term: '菩萨 (Bodhisattva)',
     definition:
-      'An enlightened being who, out of great compassion, delays their own nirvana to help all sentient beings achieve enlightenment.',
+      '一位觉悟了的众生，出于大慈悲心，推迟自己的涅槃，以帮助所有有情众生获得觉悟。',
   },
   {
-    term: 'Sangha',
+    term: '僧伽 (Sangha)',
     definition:
-      'The community of Buddhist monks, nuns, novices, and laity who follow the Dharma.',
+      '遵循佛法的佛教僧侣、尼姑、沙弥和在家众的社区。',
   },
   {
-    term: 'Anatta',
+    term: '无我 (Anatta)',
     definition:
-      'The doctrine of "non-self" – the core teaching that there is no unchanging, permanent self, soul, or essence in living beings.',
+      '“无我”的教义——核心教义是，众生没有不变的、永恒的自我、灵魂或本质。',
   },
   {
-    term: 'Dukkha',
+    term: '苦 (Dukkha)',
     definition:
-      'A central concept in Buddhism, often translated as "suffering," "stress," or "dissatisfaction." It refers to the fundamental unsatisfactoriness of all conditioned existence.',
+      '佛教的核心概念，通常翻译为“苦”、“压力”或“不满足”。它指的是一切有条件存在的根本不圆满性。',
   },
   {
-    term: 'Anicca',
+    term: '无常 (Anicca)',
     definition:
-      'The doctrine of impermanence; the understanding that all conditioned things are in a constant state of flux and change.',
+      '无常的教义；理解一切有条件的事物都处于不断变化的状态。',
   },
 ];

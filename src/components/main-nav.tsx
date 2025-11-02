@@ -19,11 +19,11 @@ import {
 import { LotusIcon } from '@/components/icons';
 
 const links = [
-  { href: '/', label: 'Home', icon: Home },
-  { href: '/meditation', label: 'Meditation', icon: Music },
-  { href: '/summarizer', label: 'Teachings', icon: BookText },
-  { href: '/dictionary', label: 'Dictionary', icon: BrainCircuit },
-  { href: '/donate', label: 'Donate', icon: HeartHandshake },
+  { href: '/', label: '主页', icon: Home },
+  { href: '/meditation', label: '冥想', icon: Music },
+  { href: '/summarizer', label: '教义', icon: BookText },
+  { href: '/dictionary', label: '词典', icon: BrainCircuit },
+  { href: '/donate', label: '捐赠', icon: HeartHandshake },
 ];
 
 export function MainNav() {
@@ -36,7 +36,7 @@ export function MainNav() {
           <LotusIcon className="h-8 w-8 text-primary" />
           <div className="group-data-[collapsible=icon]:hidden">
             <h1 className="font-headline text-xl font-semibold">
-              Enlightenment Path
+              觉悟之路
             </h1>
           </div>
         </div>

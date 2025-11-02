@@ -26,7 +26,7 @@ import { Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 const formSchema = z.object({
-  text: z.string().min(50, 'Text must be at least 50 characters.'),
+  text: z.string().min(50, '文本必须至少为50个字符。'),
   language: z.enum(['en', 'zh-CN']),
 });
 
@@ -53,8 +53,8 @@ export function SummarizerForm() {
       console.error(e);
       toast({
         variant: 'destructive',
-        title: 'Error',
-        description: 'Failed to generate summary. Please try again.',
+        title: '错误',
+        description: '生成摘要失败。请重试。',
       });
     } finally {
       setIsLoading(false);
@@ -70,10 +70,10 @@ export function SummarizerForm() {
             name="text"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Buddhist Text</FormLabel>
+                <FormLabel>佛经文本</FormLabel>
                 <FormControl>
                   <Textarea
-                    placeholder="Enter a Buddhist text here to summarize..."
+                    placeholder="在此处输入佛经文本以进行摘要..."
                     className="min-h-[200px]"
                     {...field}
                   />
@@ -88,19 +88,19 @@ export function SummarizerForm() {
               name="language"
               render={({ field }) => (
                 <FormItem className="w-full sm:w-48">
-                  <FormLabel>Summary Language</FormLabel>
+                  <FormLabel>摘要语言</FormLabel>
                   <Select
                     onValueChange={field.onChange}
                     defaultValue={field.value}
                   >
                     <FormControl>
                       <SelectTrigger>
-                        <SelectValue placeholder="Select language" />
+                        <SelectValue placeholder="选择语言" />
                       </SelectTrigger>
                     </FormControl>
                     <SelectContent>
-                      <SelectItem value="en">English</SelectItem>
-                      <SelectItem value="zh-CN">Simplified Chinese</SelectItem>
+                      <SelectItem value="en">英语</SelectItem>
+                      <SelectItem value="zh-CN">简体中文</SelectItem>
                     </SelectContent>
                   </Select>
                   <FormMessage />
@@ -116,7 +116,7 @@ export function SummarizerForm() {
                 {isLoading && (
                   <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                 )}
-                Summarize
+                摘要
               </Button>
             </div>
           </div>
@@ -126,7 +126,7 @@ export function SummarizerForm() {
       {summary && (
         <Card className="mt-8">
           <CardHeader>
-            <CardTitle className="font-headline">Summary</CardTitle>
+            <CardTitle className="font-headline">摘要</CardTitle>
           </CardHeader>
           <CardContent>
             <p className="whitespace-pre-wrap">{summary}</p>

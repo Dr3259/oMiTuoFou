@@ -15,17 +15,17 @@ import { Play, Pause, RotateCcw } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 
 const durations = [
-  { value: 5, label: '5 Minutes' },
-  { value: 10, label: '10 Minutes' },
-  { value: 15, label: '15 Minutes' },
-  { value: 20, label: '20 Minutes' },
-  { value: 30, label: '30 Minutes' },
+  { value: 5, label: '5分钟' },
+  { value: 10, label: '10分钟' },
+  { value: 15, label: '15分钟' },
+  { value: 20, label: '20分钟' },
+  { value: 30, label: '30分钟' },
 ];
 
 const sounds = [
-  { value: 'none', label: 'Silent' },
-  { value: 'white-noise', label: 'White Noise' },
-  { value: 'pink-noise', label: 'Gentle Stream' },
+  { value: 'none', label: '静音' },
+  { value: 'white-noise', label: '白噪音' },
+  { value: 'pink-noise', label: '轻柔溪流' },
 ];
 
 export function MeditationTimer() {
@@ -162,8 +162,8 @@ export function MeditationTimer() {
 
         <div className="flex w-full space-x-4">
           <Select onValueChange={handleDurationChange} defaultValue="5">
-            <SelectTrigger aria-label="Select duration">
-              <SelectValue placeholder="Duration" />
+            <SelectTrigger aria-label="选择时长">
+              <SelectValue placeholder="时长" />
             </SelectTrigger>
             <SelectContent>
               {durations.map((d) => (
@@ -174,8 +174,8 @@ export function MeditationTimer() {
             </SelectContent>
           </Select>
           <Select onValueChange={setSoundType} defaultValue="none">
-            <SelectTrigger aria-label="Select ambient sound">
-              <SelectValue placeholder="Sound" />
+            <SelectTrigger aria-label="选择环境音">
+              <SelectValue placeholder="声音" />
             </SelectTrigger>
             <SelectContent>
               {sounds.map((s) => (
@@ -193,7 +193,7 @@ export function MeditationTimer() {
             size="icon"
             className="h-16 w-16 rounded-full"
             onClick={resetTimer}
-            aria-label="Reset timer"
+            aria-label="重置计时器"
           >
             <RotateCcw className="h-6 w-6" />
           </Button>
@@ -201,7 +201,7 @@ export function MeditationTimer() {
             size="icon"
             className="h-20 w-20 rounded-full"
             onClick={toggleTimer}
-            aria-label={isActive ? 'Pause timer' : 'Start timer'}
+            aria-label={isActive ? '暂停计时器' : '开始计时器'}
           >
             {isActive ? (
               <Pause className="h-8 w-8" />

@@ -23,22 +23,16 @@ export default function DonatePage() {
     <div className="mx-auto grid max-w-5xl gap-12 md:grid-cols-2">
       <div className="space-y-4">
         <h1 className="text-3xl font-headline font-bold">
-          Support Enlightenment Path
+          支持觉悟之路
         </h1>
         <p className="text-lg text-muted-foreground">
-          Your generosity helps us maintain this space of peace and wisdom for
-          everyone.
+          您的慷慨帮助我们为每个人维持这个充满和平与智慧的空间。
         </p>
         <p>
-          Enlightenment Path is a free resource, available to all who seek
-          guidance and tranquility. We are a small team dedicated to curating
-          teachings, developing helpful tools, and ensuring the platform remains a
-          serene and accessible sanctuary.
+          觉悟之路是一个免费资源，所有寻求指导和宁静的人都可以使用。我们是一个小团队，致力于整理教义、开发有用的工具，并确保该平台仍然是一个宁静且易于访问的庇护所。
         </p>
         <p>
-          Your contribution, no matter the size, directly supports our
-          operational costs and allows us to continue our mission. Thank you for
-          being a part of our community.
+          您的贡献，无论大小，都直接支持我们的运营成本，并使我们能够继续我们的使命。感谢您成为我们社区的一员。
         </p>
 
         {donationImage && (
@@ -57,9 +51,9 @@ export default function DonatePage() {
 
       <Card className="flex flex-col justify-center self-start">
         <CardHeader>
-          <CardTitle className="font-headline">Make a Donation</CardTitle>
+          <CardTitle className="font-headline">进行捐赠</CardTitle>
           <CardDescription>
-            Choose an amount or enter a custom one.
+            选择一个金额或输入自定义金额。
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-4">
@@ -81,16 +75,16 @@ export default function DonatePage() {
             </span>
             <Input
               type="number"
-              placeholder="Custom"
+              placeholder="自定义"
               className="pl-7 text-lg"
-              aria-label="Custom donation amount"
+              aria-label="自定义捐赠金额"
             />
           </div>
         </CardContent>
         <CardFooter>
           <Button className="w-full" size="lg">
             <Heart className="mr-2 h-5 w-5" />
-            Donate Securely
+            安全捐赠
           </Button>
         </CardFooter>
       </Card>

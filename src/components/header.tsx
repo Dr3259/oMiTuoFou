@@ -6,16 +6,16 @@ import { Moon, Sun } from 'lucide-react';
 import { useState, useEffect } from 'react';
 
 const pageTitles: { [key: string]: string } = {
-  '/': 'Daily Wisdom',
-  '/meditation': 'Meditation Timer',
-  '/summarizer': 'Teachings Summarizer',
-  '/dictionary': 'Buddhist Dictionary',
-  '/donate': 'Support Us',
+  '/': '每日智慧',
+  '/meditation': '冥想计时器',
+  '/summarizer': '教义摘要器',
+  '/dictionary': '佛教词典',
+  '/donate': '支持我们',
 };
 
 export function Header() {
   const pathname = usePathname();
-  const title = pageTitles[pathname] || 'Enlightenment Path';
+  const title = pageTitles[pathname] || '觉悟之路';
   const [mounted, setMounted] = useState(false);
   const [theme, setTheme] = useState('light');
 
@@ -49,7 +49,7 @@ export function Header() {
         <SidebarTrigger />
       </div>
       <h1 className="flex-1 text-xl font-headline font-semibold">{title}</h1>
-      <Button variant="ghost" size="icon" onClick={toggleTheme} aria-label="Toggle theme">
+      <Button variant="ghost" size="icon" onClick={toggleTheme} aria-label="切换主题">
         {theme === 'light' ? (
           <Moon className="h-5 w-5" />
         ) : (

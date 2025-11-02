@@ -4,10 +4,9 @@ export default function MeditationPage() {
   return (
     <div className="mx-auto max-w-4xl space-y-8">
       <div>
-        <h1 className="text-3xl font-headline font-bold">Meditation Timer</h1>
+        <h1 className="text-3xl font-headline font-bold">冥想计时器</h1>
         <p className="text-muted-foreground">
-          Find your inner peace. Select a duration, choose a sound, and begin
-          your practice.
+          找到你内心的平静。选择一个时长，选择一个声音，然后开始你的练习。
         </p>
       </div>
       <MeditationTimer />
