@@ -18,6 +18,8 @@ export default {
     extend: {
       fontFamily: {
         sans: ['var(--font-sans)', 'sans-serif'],
+        headline: ['Belleza', 'sans-serif'],
+        body: ['Literata', 'serif'],
       },
       colors: {
         background: 'hsl(var(--background))',
@@ -58,6 +60,7 @@ export default {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
+        xl: 'calc(var(--radius) + 4px)',
       },
       keyframes: {
         'accordion-down': {
