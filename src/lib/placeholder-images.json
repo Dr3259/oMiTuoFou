@@ -29,6 +29,36 @@
       "description": "A person's hands carefully handling a delicate, old scroll on a wooden table.",
       "imageUrl": "https://images.unsplash.com/photo-1758092320366-a42aecc7fbcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwc2Nyb2xsfGVufDB8fHx8MTc2MjAxMzU1OXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "ancient scroll"
+    },
+    {
+      "id": "buddha-statue",
+      "description": "A tranquil Buddha statue in meditation pose with a soft, warm light.",
+      "imageUrl": "https://images.unsplash.com/photo-1594998638042-320743a195b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxidWRkaGElMjBzdGF0dWV8ZW58MHx8fHwxNzYyMDQzNzYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Buddha statue"
+    },
+    {
+      "id": "lotus-flower",
+      "description": "A close-up of a delicate pink lotus flower in full bloom.",
+      "imageUrl": "https://images.unsplash.com/photo-1474557157379-8aa74a69d25a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsb3R1cyUyMGZsb3dlcnxlbnwwfHx8fDE3NjIwNDM4MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lotus flower"
+    },
+    {
+      "id": "buddhist-temple",
+      "description": "A traditional Buddhist temple with a pagoda roof, nestled in a green landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1543786196-80f38c35a8a4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidWRkaGlzdCUyMHRlbXBsZXxlbnwwfHx8fDE3NjIwNDM4MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "buddhist temple"
+    },
+    {
+      "id": "incense-sticks",
+      "description": "Smoking incense sticks in a holder, with a blurred background.",
+      "imageUrl": "https://images.unsplash.com/photo-1526392092576-35a12629b3a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxpbmNlbnNlfGVufDB8fHx8MTc2MjA0Mzg2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "incense sticks"
+    },
+    {
+      "id": "prayer-wheels",
+      "description": "A row of golden Buddhist prayer wheels.",
+      "imageUrl": "https://images.unsplash.com/photo-1587399941199-a68b598b3c64?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxidWRkaGlzdCUyMHByYXllciUyMHdoZWVsc3xlbnwwfHx8fDE3NjIwNDM4OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "prayer wheels"
     }
   ]
 }
