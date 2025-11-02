@@ -45,7 +45,7 @@ export default function FiguresPage() {
               </AccordionTrigger>
               <AccordionContent className="space-y-6 text-base">
                 <div className="grid gap-6 md:grid-cols-3">
-                  <div className="md:col-span-2 space-y-4">
+                  <div className="space-y-4 md:col-span-2">
                     <p className="text-lg text-muted-foreground">
                       {figure.description}
                     </p>
@@ -61,6 +61,18 @@ export default function FiguresPage() {
                         />
                       </div>
                     )}
+                     <div className="space-y-4">
+                      {figure.stories.map((story) => (
+                        <div key={story.title}>
+                          <h3 className="font-headline text-xl font-semibold">
+                            {story.title}
+                          </h3>
+                          <p className="mt-2 text-foreground/90">
+                            {story.content}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                   {figureImage && (
                     <div className="relative hidden aspect-square overflow-hidden rounded-lg shadow-md md:block">
@@ -74,19 +86,6 @@ export default function FiguresPage() {
                       />
                     </div>
                   )}
-                </div>
-
-                <div className="space-y-4">
-                  {figure.stories.map((story) => (
-                    <div key={story.title}>
-                      <h3 className="font-headline text-xl font-semibold">
-                        {story.title}
-                      </h3>
-                      <p className="mt-2 text-foreground/90">
-                        {story.content}
-                      </p>
-                    </div>
-                  ))}
                 </div>
               </AccordionContent>
             </AccordionItem>
