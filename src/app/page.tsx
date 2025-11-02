@@ -30,19 +30,19 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="relative flex min-h-[calc(100vh-10rem)] flex-col items-center justify-center">
+    <div className="relative flex min-h-[calc(100vh-12rem)] flex-col items-center justify-center">
       {bgImage && (
         <Image
           src={bgImage.imageUrl}
           alt={bgImage.description}
           fill
-          className="object-cover -z-10"
+          className="object-cover -z-10 rounded-lg"
           data-ai-hint={bgImage.imageHint}
         />
       )}
-      <Card className="w-full max-w-2xl bg-card/80 text-center shadow-lg backdrop-blur-sm">
+      <Card className="w-full max-w-2xl bg-card/80 text-center shadow-xl backdrop-blur-sm dark:bg-card/60">
         <CardHeader>
-          <CardTitle className="font-headline text-3xl text-primary">
+          <CardTitle className="text-3xl font-semibold text-primary">
             每日智慧
           </CardTitle>
         </CardHeader>
@@ -50,7 +50,7 @@ export default function Home() {
           <blockquote className="my-6 text-2xl font-body italic">
             <p>"{quote.text}"</p>
           </blockquote>
-          <p className="text-lg font-semibold text-muted-foreground">
+          <p className="text-lg text-muted-foreground">
             - {quote.author}
           </p>
           <Button

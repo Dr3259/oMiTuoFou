@@ -9,14 +9,14 @@ export default function DictionaryPage() {
   );
   return (
     <div className="mx-auto max-w-4xl space-y-8">
-      <div>
-        <h1 className="text-3xl font-headline font-bold">佛教词典</h1>
-        <p className="text-muted-foreground">
+      <div className="text-center">
+        <h1 className="text-4xl font-bold tracking-tight lg:text-5xl">佛教词典</h1>
+        <p className="mt-4 text-lg text-muted-foreground">
           查找佛教术语和概念的含义。
         </p>
       </div>
        {dictionaryImage && (
-          <div className="relative aspect-video overflow-hidden rounded-lg">
+          <div className="relative aspect-video overflow-hidden rounded-lg shadow-lg">
             <Image
               src={dictionaryImage.imageUrl}
               alt={dictionaryImage.description}

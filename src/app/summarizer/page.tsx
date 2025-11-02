@@ -8,16 +8,16 @@ export default function SummarizerPage() {
   );
   return (
     <div className="mx-auto max-w-4xl space-y-8">
-      <div>
-        <h1 className="text-3xl font-headline font-bold">
+      <div className="text-center">
+        <h1 className="text-4xl font-bold tracking-tight lg:text-5xl">
           教义摘要器
         </h1>
-        <p className="text-muted-foreground">
+        <p className="mt-4 text-lg text-muted-foreground">
           在下方粘贴佛经文本，即可获得英文或简体中文的简明摘要。
         </p>
       </div>
       {summarizerImage && (
-          <div className="relative aspect-video overflow-hidden rounded-lg">
+          <div className="relative aspect-video overflow-hidden rounded-lg shadow-lg">
             <Image
               src={summarizerImage.imageUrl}
               alt={summarizerImage.description}

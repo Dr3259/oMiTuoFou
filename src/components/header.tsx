@@ -1,28 +1,31 @@
 'use client';
-import { SidebarTrigger } from '@/components/ui/sidebar';
 import { usePathname } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import { Moon, Sun } from 'lucide-react';
 import { useState, useEffect } from 'react';
+import Link from 'next/link';
+import { LotusIcon } from './icons';
+import { cn } from '@/lib/utils';
 
-const pageTitles: { [key: string]: string } = {
-  '/': '每日智慧',
-  '/meditation': '冥想计时器',
-  '/summarizer': '教义摘要器',
-  '/dictionary': '佛教词典',
-  '/donate': '支持我们',
-};
+const links = [
+  { href: '/', label: '主页' },
+  { href: '/meditation', label: '冥想' },
+  { href: '/summarizer', label: '教义' },
+  { href: '/dictionary', label: '词典' },
+];
 
 export function Header() {
   const pathname = usePathname();
-  const title = pageTitles[pathname] || '觉悟之路';
   const [mounted, setMounted] = useState(false);
   const [theme, setTheme] = useState('light');
 
   useEffect(() => {
     setMounted(true);
     const storedTheme = localStorage.getItem('theme');
-    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)')
+      .matches
+      ? 'dark'
+      : 'light';
     const initialTheme = storedTheme || systemTheme;
     setTheme(initialTheme);
     if (initialTheme === 'dark') {
@@ -44,18 +47,45 @@ export function Header() {
   };
 
   const renderHeader = () => (
-    <header className="sticky top-0 z-10 flex h-14 items-center gap-4 border-b bg-background/80 px-4 backdrop-blur-sm sm:px-6">
-      <div className="md:hidden">
-        <SidebarTrigger />
+    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container flex h-14 max-w-5xl items-center">
+        <div className="mr-4 flex items-center">
+          <Link href="/" className="mr-6 flex items-center space-x-2">
+            <LotusIcon className="h-6 w-6 text-primary" />
+            <span className="font-bold">觉悟之路</span>
+          </Link>
+          <nav className="hidden items-center gap-4 text-sm md:flex">
+            {links.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={cn(
+                  'transition-colors hover:text-foreground/80',
+                  pathname === link.href
+                    ? 'text-foreground'
+                    : 'text-foreground/60'
+                )}
+              >
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        </div>
+        <div className="flex flex-1 items-center justify-end">
+          <Button
+            variant="ghost"
+            size="icon"
+            onClick={toggleTheme}
+            aria-label="切换主题"
+          >
+            {theme === 'light' ? (
+              <Moon className="h-5 w-5" />
+            ) : (
+              <Sun className="h-5 w-5" />
+            )}
+          </Button>
+        </div>
       </div>
-      <h1 className="flex-1 text-xl font-headline font-semibold">{title}</h1>
-      <Button variant="ghost" size="icon" onClick={toggleTheme} aria-label="切换主题">
-        {theme === 'light' ? (
-          <Moon className="h-5 w-5" />
-        ) : (
-          <Sun className="h-5 w-5" />
-        )}
-      </Button>
     </header>
   );
 
