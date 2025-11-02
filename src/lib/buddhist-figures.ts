@@ -1,6 +1,7 @@
 export const buddhistFigures = [
   {
     name: '观音菩萨 (Guanyin Bodhisattva)',
+    imageId: 'guanyin-statue',
     description:
       '观音菩萨，又称观世音菩萨，是佛教中大慈大悲的象征。她以“千处祈求千处应，苦海常作渡人舟”的形象闻名，是东方文化中最受敬仰的菩萨之一。',
     stories: [
@@ -18,6 +19,7 @@ export const buddhistFigures = [
   },
   {
     name: '释迦牟尼佛 (Shakyamuni Buddha)',
+    imageId: 'shakyamuni-buddha-statue',
     description:
       '释迦牟尼佛，原名悉达多·乔达摩，是佛教的创始人。他被尊称为“佛陀”，意为“觉悟者”。他的教法为世人指明了一条通往解脱和智慧的道路。',
     stories: [
@@ -40,6 +42,7 @@ export const buddhistFigures = [
   },
   {
     name: '地藏菩萨 (Ksitigarbha Bodhisattva)',
+    imageId: 'ksitigarbha-statue',
     description:
       '地藏菩萨以其“地狱不空，誓不成佛；众生度尽，方证菩提”的宏大誓愿而闻名，是佛教中大愿的象征。他发愿救度六道中处于水深火热的众生，尤其以救拔地狱道众生为主。',
     stories: [
@@ -57,6 +60,7 @@ export const buddhistFigures = [
   },
   {
     name: '文殊菩萨 (Manjushri Bodhisattva)',
+    imageId: 'manjushri-statue',
     description:
       '文殊菩萨，全称文殊师利菩萨，是象征般若智慧的菩萨，常被称为“大智文殊”。他手持智慧之剑，斩断一切烦恼；坐骑为青狮，表示智慧之威猛。他常与普贤菩萨一同作为释迦牟尼佛的胁侍，分别代表智慧与行愿。',
     stories: [

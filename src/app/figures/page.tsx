@@ -34,24 +34,64 @@ export default function FiguresPage() {
       )}
 
       <Accordion type="single" collapsible className="w-full">
-        {buddhistFigures.map((figure) => (
-          <AccordionItem value={figure.name} key={figure.name}>
-            <AccordionTrigger className="font-headline text-2xl hover:no-underline">
-              {figure.name}
-            </AccordionTrigger>
-            <AccordionContent className="space-y-6 text-base">
-              <p className="text-lg text-muted-foreground">{figure.description}</p>
-              <div className="space-y-4">
-                {figure.stories.map((story) => (
-                  <div key={story.title}>
-                    <h3 className="font-headline text-xl font-semibold">{story.title}</h3>
-                    <p className="mt-2 text-foreground/90">{story.content}</p>
+        {buddhistFigures.map((figure) => {
+          const figureImage = PlaceHolderImages.find(
+            (p) => p.id === figure.imageId
+          );
+          return (
+            <AccordionItem value={figure.name} key={figure.name}>
+              <AccordionTrigger className="font-headline text-2xl hover:no-underline">
+                {figure.name}
+              </AccordionTrigger>
+              <AccordionContent className="space-y-6 text-base">
+                <div className="grid gap-6 md:grid-cols-3">
+                  <div className="md:col-span-2 space-y-4">
+                    <p className="text-lg text-muted-foreground">
+                      {figure.description}
+                    </p>
+                    {figureImage && (
+                      <div className="relative aspect-square overflow-hidden rounded-lg shadow-md md:hidden">
+                        <Image
+                          src={figureImage.imageUrl}
+                          alt={figureImage.description}
+                          fill
+                          className="object-cover"
+                          data-ai-hint={figureImage.imageHint}
+                          sizes="100vw"
+                        />
+                      </div>
+                    )}
                   </div>
-                ))}
-              </div>
-            </AccordionContent>
-          </AccordionItem>
-        ))}
+                  {figureImage && (
+                    <div className="relative hidden aspect-square overflow-hidden rounded-lg shadow-md md:block">
+                      <Image
+                        src={figureImage.imageUrl}
+                        alt={figureImage.description}
+                        fill
+                        className="object-cover"
+                        data-ai-hint={figureImage.imageHint}
+                        sizes="33vw"
+                      />
+                    </div>
+                  )}
+                </div>
+
+                <div className="space-y-4">
+                  {figure.stories.map((story) => (
+                    <div key={story.title}>
+                      <h3 className="font-headline text-xl font-semibold">
+                        {story.title}
+                      </h3>
+                      <p className="mt-2 text-foreground/90">
+                        {story.content}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </AccordionContent>
+            </AccordionItem>
+          );
+        })}
       </Accordion>
     </div>
   );
