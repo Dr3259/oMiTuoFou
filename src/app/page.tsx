@@ -13,7 +13,6 @@ export default function Home() {
 
   const getDailyQuote = () => {
     const today = new Date().toDateString();
-    // Simple pseudo-randomness based on date string to get a consistent quote for the day.
     const index =
       today.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) %
       buddhistQuotes.length;
@@ -21,15 +20,33 @@ export default function Home() {
   };
 
   const getRandomQuote = () => {
-    const randomIndex = Math.floor(Math.random() * buddhistQuotes.length);
-    setQuote(buddhistQuotes[randomIndex]);
+    let newQuote = quote;
+    // Keep trying until we get a new quote
+    while (newQuote.text === quote.text) {
+      const randomIndex = Math.floor(Math.random() * buddhistQuotes.length);
+      newQuote = buddhistQuotes[randomIndex];
+    }
+    setQuote(newQuote);
   };
+  
+  const getRandomImage = (currentImage?: ImagePlaceholder) => {
+    if (PlaceHolderImages.length <= 1) {
+      return PlaceHolderImages[0];
+    }
+    
+    let newImage = currentImage;
+    // Keep trying until we get a new image
+    while (newImage?.id === currentImage?.id) {
+      const randomIndex = Math.floor(Math.random() * PlaceHolderImages.length);
+      newImage = PlaceHolderImages[randomIndex];
+    }
+    return newImage;
+  };
+
 
   useEffect(() => {
     setQuote(getDailyQuote());
-    // Select a random background image on the client side
-    const randomImageIndex = Math.floor(Math.random() * PlaceHolderImages.length);
-    setBgImage(PlaceHolderImages[randomImageIndex]);
+    setBgImage(getRandomImage());
   }, []);
 
   return (
@@ -44,6 +61,7 @@ export default function Home() {
           priority
         />
       )}
+      <div className="absolute inset-0 bg-black/20 -z-10 rounded-lg" />
       <Card className="w-full max-w-2xl bg-card/80 text-center shadow-xl backdrop-blur-sm dark:bg-card/60">
         <CardHeader>
           <CardTitle className="font-headline text-3xl font-semibold text-primary">
