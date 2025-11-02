@@ -4,9 +4,12 @@ import { Card, CardHeader, CardTitle, CardContent } from '@/components/ui/card';
 import { buddhistQuotes } from '@/lib/quotes';
 import { RefreshCw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
+import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export default function Home() {
   const [quote, setQuote] = useState({ text: '', author: '' });
+  const bgImage = PlaceHolderImages.find((p) => p.id === 'home-background-image');
 
   const getDailyQuote = () => {
     const today = new Date().toDateString();
@@ -27,15 +30,24 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-[calc(100vh-10rem)]">
-      <Card className="w-full max-w-2xl text-center shadow-lg bg-card/80 backdrop-blur-sm">
+    <div className="relative flex min-h-[calc(100vh-10rem)] flex-col items-center justify-center">
+      {bgImage && (
+        <Image
+          src={bgImage.imageUrl}
+          alt={bgImage.description}
+          fill
+          className="object-cover -z-10"
+          data-ai-hint={bgImage.imageHint}
+        />
+      )}
+      <Card className="w-full max-w-2xl bg-card/80 text-center shadow-lg backdrop-blur-sm">
         <CardHeader>
           <CardTitle className="font-headline text-3xl text-primary">
             每日智慧
           </CardTitle>
         </CardHeader>
         <CardContent>
-          <blockquote className="text-2xl font-body italic my-6">
+          <blockquote className="my-6 text-2xl font-body italic">
             <p>"{quote.text}"</p>
           </blockquote>
           <p className="text-lg font-semibold text-muted-foreground">

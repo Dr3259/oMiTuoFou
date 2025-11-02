@@ -5,6 +5,30 @@
       "description": "A serene temple garden with raked sand and stones.",
       "imageUrl": "https://images.unsplash.com/photo-1490713575234-cbe010982904?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx6ZW4lMjBnYXJkZW58ZW58MHx8fHwxNzYxOTkxODY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "zen garden"
+    },
+    {
+      "id": "home-background-image",
+      "description": "Misty mountains at sunrise, creating a serene and vast landscape.",
+      "imageUrl": "https://images.unsplash.com/photo-1675652202189-d33f7fa075f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtaXN0eSUyMG1vdW50YWluc3xlbnwwfHx8fDE3NjIwNDIyNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "misty mountains"
+    },
+    {
+      "id": "meditation-page-image",
+      "description": "A stack of smooth stones balanced on a wooden surface, with a blurred natural background.",
+      "imageUrl": "https://images.unsplash.com/photo-1736906156147-1e84085fbb06?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiYWxhbmNlZCUyMHN0b25lc3xlbnwwfHx8fDE3NjIwNDIyNTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "balanced stones"
+    },
+    {
+      "id": "summarizer-page-image",
+      "description": "An open ancient book with glowing symbols, resting in a library.",
+      "imageUrl": "https://images.unsplash.com/photo-1569586858882-910aaf6e80ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwYm9va3xlbnwwfHx8fDE3NjE5ODk3MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient book"
+    },
+    {
+      "id": "dictionary-page-image",
+      "description": "A person's hands carefully handling a delicate, old scroll on a wooden table.",
+      "imageUrl": "https://images.unsplash.com/photo-1758092320366-a42aecc7fbcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwc2Nyb2xsfGVufDB8fHx8MTc2MjAxMzU1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient scroll"
     }
   ]
 }
