@@ -36,7 +36,8 @@ export function MeditationTimer() {
   const { toast } = useToast();
 
   const timerId = useRef<NodeJS.Timeout | null>(null);
-  const audioPlayer = useRef<Tone.Noise | null>(null);
+  const audioPlayer = useRef<Tone.Noise | Tone.Player | null>(null);
+  const filterRef = useRef<Tone.AutoFilter | null>(null);
 
   const playEndBell = useCallback(() => {
     // A simple synthesized bell sound
@@ -57,6 +58,10 @@ export function MeditationTimer() {
       audioPlayer.current.dispose();
       audioPlayer.current = null;
     }
+    if (filterRef.current) {
+      filterRef.current.dispose();
+      filterRef.current = null;
+    }
   }, []);
 
   useEffect(() => {
@@ -71,10 +76,12 @@ export function MeditationTimer() {
     stopAmbientSound();
     if (isActive && soundType !== 'none') {
       const noise = new Tone.Noise(soundType as 'white' | 'pink').start();
+      noise.volume.value = -20; // Set volume on the noise source
       const filter = new Tone.AutoFilter('4n').toDestination().start();
       noise.connect(filter);
-      filter.volume.value = -20; // Lower volume for ambience
+      
       audioPlayer.current = noise;
+      filterRef.current = filter;
     }
   }, [isActive, soundType, stopAmbientSound]);
 
