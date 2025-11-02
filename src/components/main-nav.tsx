@@ -23,7 +23,6 @@ const links = [
   { href: '/meditation', label: '冥想', icon: Music },
   { href: '/summarizer', label: '教义', icon: BookText },
   { href: '/dictionary', label: '词典', icon: BrainCircuit },
-  { href: '/donate', label: '捐赠', icon: HeartHandshake },
 ];
 
 export function MainNav() {
@@ -45,7 +44,7 @@ export function MainNav() {
         <SidebarMenu>
           {links.map((link) => (
             <SidebarMenuItem key={link.href}>
-              <Link href={link.href} passHref>
+              <Link href={link.href}>
                 <SidebarMenuButton
                   isActive={pathname === link.href}
                   tooltip={link.label}
