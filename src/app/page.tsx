@@ -5,11 +5,11 @@ import { buddhistQuotes } from '@/lib/quotes';
 import { RefreshCw } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages, ImagePlaceholder } from '@/lib/placeholder-images';
 
 export default function Home() {
   const [quote, setQuote] = useState({ text: '', author: '' });
-  const bgImage = PlaceHolderImages.find((p) => p.id === 'home-background-image');
+  const [bgImage, setBgImage] = useState<ImagePlaceholder | undefined>(undefined);
 
   const getDailyQuote = () => {
     const today = new Date().toDateString();
@@ -27,10 +27,13 @@ export default function Home() {
 
   useEffect(() => {
     setQuote(getDailyQuote());
+    // Select a random background image on the client side
+    const randomImageIndex = Math.floor(Math.random() * PlaceHolderImages.length);
+    setBgImage(PlaceHolderImages[randomImageIndex]);
   }, []);
 
   return (
-    <div className="relative flex min-h-[calc(100vh-12rem)] flex-col items-center justify-center">
+    <div className="relative flex min-h-[calc(100vh-12rem)] flex-col items-center justify-center rounded-xl">
       {bgImage && (
         <Image
           src={bgImage.imageUrl}
@@ -38,11 +41,12 @@ export default function Home() {
           fill
           className="object-cover -z-10 rounded-lg"
           data-ai-hint={bgImage.imageHint}
+          priority
         />
       )}
       <Card className="w-full max-w-2xl bg-card/80 text-center shadow-xl backdrop-blur-sm dark:bg-card/60">
         <CardHeader>
-          <CardTitle className="text-3xl font-semibold text-primary">
+          <CardTitle className="font-headline text-3xl font-semibold text-primary">
             每日智慧
           </CardTitle>
         </CardHeader>
