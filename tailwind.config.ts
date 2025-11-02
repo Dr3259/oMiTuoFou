@@ -17,9 +17,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        sans: ['var(--font-sans)', 'sans-serif'],
-        headline: ['Belleza', 'sans-serif'],
-        body: ['Literata', 'serif'],
+        headline: ['var(--font-belleza)', 'sans-serif'],
+        body: ['var(--font-literata)', 'serif'],
       },
       colors: {
         background: 'hsl(var(--background))',
