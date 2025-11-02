@@ -24,8 +24,8 @@ const durations = [
 
 const sounds = [
   { value: 'none', label: '静音' },
-  { value: 'white-noise', label: '白噪音' },
-  { value: 'pink-noise', label: '轻柔溪流' },
+  { value: 'white', label: '白噪音' },
+  { value: 'pink', label: '轻柔溪流' },
 ];
 
 export function MeditationTimer() {
