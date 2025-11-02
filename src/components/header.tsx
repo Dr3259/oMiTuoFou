@@ -12,6 +12,7 @@ const links = [
   { href: '/meditation', label: '冥想' },
   { href: '/summarizer', label: '教义' },
   { href: '/dictionary', label: '词典' },
+  { href: '/donate', label: '捐赠' },
 ];
 
 export function Header() {
@@ -47,23 +48,21 @@ export function Header() {
   };
 
   const renderHeader = () => (
-    <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 max-w-5xl items-center">
-        <div className="mr-4 flex items-center">
-          <Link href="/" className="mr-6 flex items-center space-x-2">
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur-sm supports-[backdrop-filter]:bg-background/60">
+      <div className="container flex h-16 max-w-7xl items-center justify-between px-4">
+        <div className="flex items-center gap-6">
+          <Link href="/" className="flex items-center gap-2">
             <LotusIcon className="h-6 w-6 text-primary" />
-            <span className="font-bold">觉悟之路</span>
+            <span className="font-semibold">觉悟之路</span>
           </Link>
-          <nav className="hidden items-center gap-4 text-sm md:flex">
+          <nav className="hidden items-center gap-6 text-sm md:flex">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 className={cn(
-                  'transition-colors hover:text-foreground/80',
-                  pathname === link.href
-                    ? 'text-foreground'
-                    : 'text-foreground/60'
+                  'text-muted-foreground transition-colors hover:text-foreground',
+                  pathname === link.href && 'text-foreground'
                 )}
               >
                 {link.label}
@@ -71,12 +70,13 @@ export function Header() {
             ))}
           </nav>
         </div>
-        <div className="flex flex-1 items-center justify-end">
+
+        <div className="flex items-center gap-4">
           <Button
             variant="ghost"
             size="icon"
             onClick={toggleTheme}
-            aria-label="切换主题"
+            aria-label="Toggle theme"
           >
             {theme === 'light' ? (
               <Moon className="h-5 w-5" />
@@ -89,5 +89,5 @@ export function Header() {
     </header>
   );
 
-  return mounted ? renderHeader() : <div className="h-14 border-b" />;
+  return mounted ? renderHeader() : <div className="sticky top-0 z-50 h-16 w-full border-b" />;
 }
