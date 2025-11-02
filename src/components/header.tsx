@@ -12,11 +12,13 @@ import {
 import { Menu } from 'lucide-react';
 import { useState } from 'react';
 
+
 const links = [
   { href: '/', label: '主页' },
   { href: '/meditation', label: '冥想' },
   { href: '/summarizer', label: '教义' },
   { href: '/dictionary', label: '词典' },
+  { href: '/figures', label: '佛学人物' },
 ];
 
 export function Header() {
@@ -75,17 +77,24 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur-sm supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 max-w-7xl items-center justify-between px-4">
+      <div className="container flex h-16 max-w-5xl items-center justify-between px-4">
         <div className="flex items-center gap-6">
           <Link href="/" className="hidden items-center gap-2 md:flex">
             <LotusIcon className="h-6 w-6 text-primary" />
             <span className="font-semibold sm:inline-block">觉悟之路</span>
           </Link>
-          <DesktopNav />
+           <div className="hidden md:block">
+             <DesktopNav />
+           </div>
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-4 md:hidden">
           <MobileNav />
+        </div>
+         <div className="hidden items-center gap-4 md:flex">
+          <Link href="/donate">
+            <Button>捐赠</Button>
+          </Link>
         </div>
       </div>
     </header>
