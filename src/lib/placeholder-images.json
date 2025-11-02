@@ -1,12 +1,6 @@
 {
   "placeholderImages": [
     {
-      "id": "donation-page-image",
-      "description": "A serene temple garden with raked sand and stones.",
-      "imageUrl": "https://images.unsplash.com/photo-1490713575234-cbe010982904?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx6ZW4lMjBnYXJkZW58ZW58MHx8fHwxNzYxOTkxODY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "zen garden"
-    },
-    {
       "id": "home-background-image",
       "description": "Misty mountains at sunrise, creating a serene and vast landscape.",
       "imageUrl": "https://images.unsplash.com/photo-1675652202189-d33f7fa075f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtaXN0eSUyMG1vdW50YWluc3xlbnwwfHx8fDE3NjIwNDIyNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",

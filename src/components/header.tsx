@@ -91,11 +91,6 @@ export function Header() {
         <div className="flex items-center gap-4 md:hidden">
           <MobileNav />
         </div>
-         <div className="hidden items-center gap-4 md:flex">
-          <Link href="/donate">
-            <Button>捐赠</Button>
-          </Link>
-        </div>
       </div>
     </header>
   );
